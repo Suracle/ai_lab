@@ -1,0 +1,72 @@
+# =====================================
+# macOS
+# =====================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+._.Trashes
+.VolumeIcon.icns
+*.swp
+
+# =====================================
+# Windows
+# =====================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# =====================================
+# Python
+# =====================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.manifest
+*.spec
+*.pyo
+*.pyd
+*.log
+
+# =====================================
+# Virtual Environment
+# =====================================
+# venv
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# =====================================
+# Jupyter Notebook
+# =====================================
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+profile_default/
+ipython_config.py
+
+# =====================================
+# VSCode / IDE
+# =====================================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# =====================================
+# Colab
+# =====================================
+# Colab local files
+*.local
